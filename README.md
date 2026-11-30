@@ -275,3 +275,7 @@ The ADC value, percentage, and water-level status are transmitted through **USAR
 Thus, the Water Level Indicator using STM32 Nucleo-L031K6 was designed and implemented successfully. The water level was measured using the ADC and displayed as LOW, MEDIUM, or HIGH on the Wokwi Serial Monitor.
 
 Thus, the **Water Level Indicator using STM32 Nucleo-L031K6** was designed and implemented successfully. The water level was measured using the ADC and displayed as **LOW, MEDIUM, or HIGH** on the Wokwi Serial Monitor.
+
+
+.
+,
